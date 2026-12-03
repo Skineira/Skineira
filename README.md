@@ -111,9 +111,8 @@ I am currently focusing on:
 
 ## 📫 Contact
 
-- GitHub: https://github.com/amandadefarias
-- LinkedIn: https://www.linkedin.com/in/amanda-de-farias/
-
+- GitHub: https://github.com/Skineira
+- LinkedIn: https://linkedin.com/in/isaac-borge-magalhaes-654018378/
 ---
 
 <p align="center">
